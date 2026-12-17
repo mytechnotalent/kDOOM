@@ -1,0 +1,17 @@
+// =============================================================
+// FILE: kdoom.rc
+//
+// DESCRIPTION:
+// Windows resources for kDOOM.
+//
+// BRIEF:
+// Embeds the game icon. GLFW (inside raylib) loads the icon named
+// GLFW_ICON for the window and taskbar, and Explorer shows the
+// first icon in the executable.
+//
+// AUTHOR: Kevin Thomas
+// CREATION DATE: December 16, 2026
+// UPDATE DATE: December 16, 2026
+// =============================================================
+
+GLFW_ICON ICON "res/kdoom.ico"

@@ -1,0 +1,8 @@
+*.wad
+!wad/doom1.wad
+kdoom
+kdoom.exe
+vendor/
+kdoom.res
+CHAPTERS/examples/*/ch[0-9][0-9]
+CHAPTERS/examples/*/ch[0-9][0-9].exe
